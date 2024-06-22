@@ -1,9 +1,3 @@
-Welcome to the cad_public wiki!
-# LISP
-LISP has test programs.
-
-# CSharp
-CSharp has test programs.
-
-# C++
-C++ has test programs.
+# Hello プロジェクト
+"Hello World" とコンソール表示するだけのコマンドを、LISP, C#, C++ で作成しました。
+"Hello World" とメッセージボックスに表示するだけのコマンドを、LISP, C#, C++ で作成しました。
