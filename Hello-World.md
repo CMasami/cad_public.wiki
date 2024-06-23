@@ -13,6 +13,10 @@ APPLOADコマンドのヒストリー機能では以前にロードしたプロ�
 
 ![image](https://github.com/CMasami/cad_public/assets/75966289/8be4b66f-d487-41e4-be3c-01619be0f75c)
 
+LISPのソースファイルは拡張子 .LSP です。
+ダイアログボックス定義ファイルの拡張子は .DCL です。
+どちらも日本語ならシフトJISのテキストファイルとして作成します。
+
 ## C#の場合
 [hellocsプロジェクト](https://github.com/CMasami/cad_public/tree/main/csharp/hellocs)
 1. APPLOADコマンドでHelloCS.dllファイルをロードします。
@@ -20,6 +24,22 @@ APPLOADコマンドのヒストリー機能では以前にロードしたプロ�
 1. CSHELLOMSG コマンドを実行します。
 
 ![image](https://github.com/CMasami/cad_public/assets/75966289/0b99b463-2990-4c67-b142-87c6f018b573)
+
+C#やVB.NetなどMicrosoft .Net Framework version 4.8 を使ったクラスライブラリのプロジェクトを作成します。
+
+AutoCADは、AcMgd.dll, AcCoreMgd.dll, AcDbMgd.dll への参照が必要です。ローカルコピーは不要です。
+IJCAD 2024は、GcMgd.dll, GcCoreMgd.dll, GcDbMgd.dll への参照が必要です。ローカルコピーは不要です。
+ARESは、TD_Mgd.dll, FxCoreMgd.dll への参照が必要です。ローカルコピーは不要です。
+
+名前空間を次のように宣言しておくと便利です。
+
+`using Itjp.Ijcad.ApplicationServices;`
+`using Itjp.Ijcad.DatabaseServices;`
+`using Itjp.Ijcad.EditorInput;`
+`using Itjp.Ijcad.Runtime;`
+
+AutoCADなら、Autodesk.AutoCAD.ApplicationServices などです。
+ARESは、Teigha.ApplicationServices などになります。 
 
 ## C++の場合
 [grxhelloプロジェクト](https://github.com/CMasami/cad_public/tree/main/cpp/GrxHello)
