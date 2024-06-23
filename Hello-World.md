@@ -41,9 +41,20 @@ ARESは、TD_Mgd.dll, FxCoreMgd.dll への参照が必要です。ローカル�
 > 
 > using Itjp.Ijcad.Runtime;
 
-
 AutoCADなら、Autodesk.AutoCAD.ApplicationServices などです。
 ARESは、Teigha.ApplicationServices などになります。 
+
+クラスライブラリのスケルトンコードはそのまま使います。
+コマンドとして公開する手続きを含むクラスは public にする必要があります。
+コマンドとして公開する手続き（関数）は public にする必要があります。
+関数には、CommandMethod 属性が必要になります。
+
+>  [CommandMethod("CSHELLO")]
+>
+>  public void cmdCsHello()
+
+Application のインスタンスからアクティブなドキュメント（図面）のインスタンスを取得して、
+ドキュメントが持っているエディターやデータベースのインスタンスを操作するのが基本です。
 
 ## C++の場合
 [grxhelloプロジェクト](https://github.com/CMasami/cad_public/tree/main/cpp/GrxHello)
