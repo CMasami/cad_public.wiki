@@ -33,12 +33,14 @@ ARESは、TD_Mgd.dll, FxCoreMgd.dll への参照が必要です。ローカル�
 
 名前空間を次のように宣言しておくと便利です。
 
-`
-using Itjp.Ijcad.ApplicationServices;
-using Itjp.Ijcad.DatabaseServices;
-using Itjp.Ijcad.EditorInput;
-using Itjp.Ijcad.Runtime;
-`
+> using Itjp.Ijcad.ApplicationServices;
+> 
+> using Itjp.Ijcad.DatabaseServices;
+> 
+> using Itjp.Ijcad.EditorInput;
+> 
+> using Itjp.Ijcad.Runtime;
+
 
 AutoCADなら、Autodesk.AutoCAD.ApplicationServices などです。
 ARESは、Teigha.ApplicationServices などになります。 
