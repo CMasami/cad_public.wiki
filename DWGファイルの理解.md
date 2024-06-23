@@ -13,3 +13,11 @@ Open Design Alliance 提供の DWG ファイルビューワーで新規図面を
 ![image](https://github.com/CMasami/cad_public/assets/75966289/38349405-dba7-46e8-824f-b0482853bdee)
 
 現在表示しているのは モデル レイアウトです。レイアウトは図面に存在するそれぞれのページになります。
+
+![image](https://github.com/CMasami/cad_public/assets/75966289/2459c367-9ab8-480e-93ae-a21a00043637)
+
+View メニューの System Variables から、図面に保存されるシステム変数の内容を確認することもできます。
+
+![image](https://github.com/CMasami/cad_public/assets/75966289/3e693353-d347-4a3b-89eb-a83167260997)
+
+
