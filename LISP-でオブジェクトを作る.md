@@ -1,0 +1,1 @@
+[LISPでオブジェクトを作る](https://github.com/CMasami/cad_public/blob/main/lisp/database.lsp)
